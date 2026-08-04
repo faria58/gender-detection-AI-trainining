@@ -1,0 +1,81 @@
+{
+  "CompileOption": {
+    "InputFile": "C:\\Users\\Notebook\\Desktop\\k230_gender_detection\\scripts\\gender_detection_quant.tflite",
+    "InputFormat": "tflite",
+    "DumpFlags": 0,
+    "DumpDir": "D:\\Trained",
+    "QuantizeOptions": {
+      "CalibrationDataset": null,
+      "CalibrationMethod": 0,
+      "BindQuantMethod": false,
+      "UseSquant": false,
+      "UseAdaRound": false,
+      "QuantType": {
+        "Attributes": 1,
+        "FullName": "UInt8",
+        "ShortName": "u8",
+        "CLRType": "System.Byte, System.Private.CoreLib, Version=7.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e",
+        "SizeInBytes": 1,
+        "TypeCode": 6
+      },
+      "WQuantType": {
+        "Attributes": 1,
+        "FullName": "UInt8",
+        "ShortName": "u8",
+        "CLRType": "System.Byte, System.Private.CoreLib, Version=7.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e",
+        "SizeInBytes": 1,
+        "TypeCode": 6
+      },
+      "ModelQuantMode": 1,
+      "QuantScheme": "",
+      "QuantSchemeInnerCheck": "",
+      "QuantSchemeStrictMode": false,
+      "ExportQuantScheme": false,
+      "ExportQuantSchemePath": "",
+      "ExportWeightRangeByChannel": false,
+      "DumpQuantError": false,
+      "DumpQuantErrorSymmetricForSigned": false
+    },
+    "PreProcess": false,
+    "InputLayout": "NCHW",
+    "OutputLayout": "NCHW",
+    "InputType": 2,
+    "InputShape": [
+      1,
+      3,
+      24,
+      24
+    ],
+    "InputRange": [
+      -1.0,
+      1.0
+    ],
+    "SwapRB": false,
+    "LetterBoxValue": 0.0,
+    "Mean": [
+      0.0
+    ],
+    "Std": [
+      0.0
+    ],
+    "ModelLayout": "NCHW",
+    "ShapeBucketOptions": {
+      "Enable": false,
+      "VarMap": {},
+      "RangeInfo": {},
+      "SegmentsCount": 0,
+      "FixVarMap": {}
+    },
+    "IsBenchmarkOnly": false,
+    "TargetCompileOptions": null
+  },
+  "MixQuantize": false,
+  "UseQuantize": true,
+  "PreprocessMode": 0,
+  "DumpFlags": [],
+  "Target": "k230",
+  "KmodelPath": "C:\\nncase\\nncase_dump\\test.kmodel",
+  "ResultDir": "C:\\nncase\\nncase_dump",
+  "InputPathList": [],
+  "EnableShapeBucket": false
+}
